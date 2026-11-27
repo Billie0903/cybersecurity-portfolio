@@ -1,10 +1,10 @@
 # Cybersecurity Portfolio
 
-**Bùi Minh Anh (Timmy)** · BSc (Hons) Computing, University of Greenwich · Aspiring SOC Analyst
+**Bùi Minh Anh (Timmy)** · BSc (Hons) Computing, University of Greenwich · Aspiring SOC Analyst/Pen Tester
 
 ![Google Cybersecurity Certificate](https://img.shields.io/badge/Google%20Cybersecurity%20Certificate-4%2F9%20courses-1F3864)
 
-📧 timbui0309.prof@gmail.com · 🐙 [github.com/Billie0903](https://github.com/Billie0903)
+ timbui0309.prof@gmail.com ·  [github.com/Billie0903](https://github.com/Billie0903)
 
 This portfolio contains incident reports, traffic analyses and security assessments that I completed for the **Google Cybersecurity Professional Certificate**. Each project is based on a realistic scenario and shows how I investigate security events, document findings and recommend fixes.
 
