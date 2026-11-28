@@ -2,7 +2,7 @@
 
 **Bùi Minh Anh (Timmy)** · BSc (Hons) Computing, University of Greenwich · Aspiring SOC Analyst/Pen Tester
 
-![Google Cybersecurity Certificate](https://img.shields.io/badge/Google%20Cybersecurity%20Certificate-4%2F9%20courses-1F3864)
+![Google Cybersecurity Certificate](https://img.shields.io/badge/Google%20Cybersecurity%20Certificate-5%2F9%20courses-1F3864)
 
  timbui0309.prof@gmail.com ·  [github.com/Billie0903](https://github.com/Billie0903)
 
@@ -25,6 +25,9 @@ This portfolio contains incident reports, traffic analyses and security assessme
 | 09 | [Data Leak Analysis: Least Privilege](09-data-leak-least-privilege/) | Investigated an accidental data leak and recommended access controls to prevent it | NIST SP 800-53 AC-6, least privilege, RBAC |
 | 10 | [Home Asset Inventory](10-home-asset-inventory/) | Inventoried network devices and classified them by sensitivity | Asset management, data classification, CIA triad |
 | 11 | [Vulnerability Assessment: Public Database Server](11-vulnerability-assessment-database/) | Assessed the risks of a publicly accessible database server and wrote a remediation plan | NIST SP 800-30, threat modelling, AAA framework, defense in depth |
+| 12 | [Access Control Investigation: Payroll Fraud](12-access-control-investigation/) | Traced an unauthorized payroll payment to a former contractor's active account by cross-referencing event logs with the employee directory | Event log analysis, AAA framework, least privilege, offboarding |
+| 13 | [USB Baiting Attack Analysis](13-usb-baiting-analysis/) | Analysed a USB drive found at a hospital from both the target's and the attacker's perspective | Attack vectors, social engineering, PII, technical/operational/managerial controls |
+| 14 | [PASTA Threat Model: Sneaker Marketplace App](14-pasta-threat-model/) | Threat-modelled a new shopping app through all 7 PASTA stages before launch | PASTA, SQL injection, OWASP, PCI DSS, secure design |
 
 ## Tools I built
 
@@ -45,6 +48,8 @@ This portfolio contains incident reports, traffic analyses and security assessme
 - **SQL:** filtering logs and employee records with `AND`, `OR`, `NOT` and `LIKE`
 - **Risk and asset management:** risk registers, asset inventories, data classification, NIST SP 800-53
 - **Vulnerability management:** qualitative vulnerability assessments with NIST SP 800-30, remediation planning
+- **Threat modelling:** PASTA framework, attack trees, data flow diagrams, attacker mindset
+- **Access control:** AAA framework, event log investigation, offboarding and account lifecycle
 
 ---
 
