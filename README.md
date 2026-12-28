@@ -2,11 +2,11 @@
 
 **Bùi Minh Anh (Timmy)** · BSc (Hons) Computing, University of Greenwich · Aspiring SOC Analyst/Pen Tester
 
-![Google Cybersecurity Certificate](https://img.shields.io/badge/Google%20Cybersecurity%20Certificate-5%2F9%20courses-1F3864)
+[![Google Cybersecurity Certificate](https://img.shields.io/badge/Google%20Cybersecurity%20Certificate-Completed-2E7D32)](https://coursera.org/verify/professional-cert/H3HDD6SEO1SD)
 
  timbui0309.prof@gmail.com ·  [github.com/Billie0903](https://github.com/Billie0903)
 
-This portfolio contains incident reports, traffic analyses and security assessments that I completed for the **Google Cybersecurity Professional Certificate**. Each project is based on a realistic scenario and shows how I investigate security events, document findings and recommend fixes.
+This portfolio contains incident reports, traffic analyses and security assessments that I completed for the **Google Cybersecurity Professional Certificate** (completed December 2026, [verify](https://coursera.org/verify/professional-cert/H3HDD6SEO1SD)). Each project is based on a realistic scenario and shows how I investigate security events, document findings and recommend fixes.
 
 ---
 
@@ -28,6 +28,11 @@ This portfolio contains incident reports, traffic analyses and security assessme
 | 12 | [Access Control Investigation: Payroll Fraud](12-access-control-investigation/) | Traced an unauthorized payroll payment to a former contractor's active account by cross-referencing event logs with the employee directory | Event log analysis, AAA framework, least privilege, offboarding |
 | 13 | [USB Baiting Attack Analysis](13-usb-baiting-analysis/) | Analysed a USB drive found at a hospital from both the target's and the attacker's perspective | Attack vectors, social engineering, PII, technical/operational/managerial controls |
 | 14 | [PASTA Threat Model: Sneaker Marketplace App](14-pasta-threat-model/) | Threat-modelled a new shopping app through all 7 PASTA stages before launch | PASTA, SQL injection, OWASP, PCI DSS, secure design |
+| 15 | [Incident Handler's Journal](15-incident-handlers-journal/) | Documented four incident response activities: a ransomware attack, a VirusTotal malware investigation, a phishing alert escalation and a packet analyzer comparison | NIST incident response lifecycle, 5 W's, VirusTotal, Wireshark, tcpdump, playbooks |
+| 16 | [Malware Hash Investigation: VirusTotal and Pyramid of Pain](16-virustotal-pyramid-of-pain/) | Confirmed a phishing attachment as Flagpro malware on VirusTotal and mapped its IoCs (hash, IP, domain, TTPs) to the Pyramid of Pain | VirusTotal, IoCs, Pyramid of Pain, MITRE ATT&CK |
+| 17 | [Phishing Alert Triage and Escalation](17-phishing-alert-triage/) | Followed a phishing playbook to evaluate alert ticket A-2703 and escalated it to level-two SOC with evidence | Phishing analysis, playbooks, alert ticketing, SOC triage |
+| 18 | [Wireshark vs tcpdump Comparison](18-wireshark-vs-tcpdump/) | Compared the features, filtering and use cases of two network protocol analyzers | Wireshark, tcpdump, BPF filters, packet analysis |
+| 19 | [Python Allow List Automation](19-python-allow-list-automation/) | Wrote a Python algorithm that removes revoked IP addresses from a health care company's allow list file | Python, file handling, `.split()`, `for` loops, `.remove()`, least privilege |
 
 ## Tools I built
 
@@ -44,6 +49,7 @@ This portfolio contains incident reports, traffic analyses and security assessme
 - **Attack identification:** DoS, SYN flood, ICMP flood, brute force, malware redirects
 - **Incident response and reporting:** clear, evidence-based reports using the NIST CSF
 - **Network hardening:** firewall rules, port filtering, MFA, password policies, IDS/IPS
+- **Python automation:** parsing and updating files, loops and conditionals for security tasks
 - **Linux:** file permissions, hidden files, the principle of least privilege
 - **SQL:** filtering logs and employee records with `AND`, `OR`, `NOT` and `LIKE`
 - **Risk and asset management:** risk registers, asset inventories, data classification, NIST SP 800-53
