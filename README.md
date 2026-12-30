@@ -33,6 +33,7 @@ This portfolio contains incident reports, traffic analyses and security assessme
 | 17 | [Phishing Alert Triage and Escalation](17-phishing-alert-triage/) | Followed a phishing playbook to evaluate alert ticket A-2703 and escalated it to level-two SOC with evidence | Phishing analysis, playbooks, alert ticketing, SOC triage |
 | 18 | [Wireshark vs tcpdump Comparison](18-wireshark-vs-tcpdump/) | Compared the features, filtering and use cases of two network protocol analyzers | Wireshark, tcpdump, BPF filters, packet analysis |
 | 19 | [Python Allow List Automation](19-python-allow-list-automation/) | Wrote a Python algorithm that removes revoked IP addresses from a health care company's allow list file | Python, file handling, `.split()`, `for` loops, `.remove()`, least privilege |
+| 20 | [Internal Security Audit: Botium Toys](20-botium-toys-security-audit/) | Audited a fictional retailer against 14 security controls and 12 compliance practices, then ranked the fixes by priority | NIST CSF, PCI DSS, GDPR, SOC 1/SOC 2, controls assessment, gap analysis |
 
 ## Tools I built
 
@@ -52,6 +53,7 @@ This portfolio contains incident reports, traffic analyses and security assessme
 - **Python automation:** parsing and updating files, loops and conditionals for security tasks
 - **Linux:** file permissions, hidden files, the principle of least privilege
 - **SQL:** filtering logs and employee records with `AND`, `OR`, `NOT` and `LIKE`
+- **Security auditing and compliance:** controls assessments, gap analysis and prioritised recommendations against PCI DSS, GDPR and SOC 1/SOC 2
 - **Risk and asset management:** risk registers, asset inventories, data classification, NIST SP 800-53
 - **Vulnerability management:** qualitative vulnerability assessments with NIST SP 800-30, remediation planning
 - **Threat modelling:** PASTA framework, attack trees, data flow diagrams, attacker mindset
